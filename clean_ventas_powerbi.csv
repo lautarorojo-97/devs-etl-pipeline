@@ -1,0 +1,241 @@
+id_transaccion,fecha,producto,categoria,region,cantidad,precio_unitario,costo_unitario,anio_mes,ingreso_total,costo_total,ganancia_neta,margen_porcentaje
+TRX-1001,2026-07-04,Mantenimiento & Soporte Mensual,Servicios,Córdoba,4,300.0,90.0,2026-07,1200.0,360.0,840.0,70.0
+TRX-1002,2026-06-06,ERP Cloud Licencia Anual,Software,GBA Oeste,4,1200.0,350.0,2026-06,4800.0,1400.0,3400.0,70.83
+TRX-1003,2026-03-19,Integración API / E-Commerce,Software,CABA,4,1100.0,390.0,2026-03,4400.0,1560.0,2840.0,64.55
+TRX-1004,2026-11-07,Desarrollo Web Corporativo,Servicios,Córdoba,3,850.0,280.0,2026-11,2550.0,840.0,1710.0,67.06
+TRX-1005,2026-08-21,Integración API / E-Commerce,Software,GBA Norte,4,1100.0,390.0,2026-08,4400.0,1560.0,2840.0,64.55
+TRX-1006,2026-02-23,Auditoría de Seguridad & Datos,Consultoría,Sin Especificar,4,950.0,310.0,2026-02,3800.0,1240.0,2560.0,67.37
+TRX-1007,2026-04-09,Auditoría de Seguridad & Datos,Consultoría,Sin Especificar,4,950.0,310.0,2026-04,3800.0,1240.0,2560.0,67.37
+TRX-1008,2026-05-21,Integración API / E-Commerce,Software,Sin Especificar,3,1100.0,390.0,2026-05,3300.0,1170.0,2130.0,64.55
+TRX-1009,2026-04-01,Desarrollo Web Corporativo,Servicios,Sin Especificar,5,850.0,280.0,2026-04,4250.0,1400.0,2850.0,67.06
+TRX-1010,2026-07-25,Auditoría de Seguridad & Datos,Consultoría,Córdoba,2,950.0,310.0,2026-07,1900.0,620.0,1280.0,67.37
+TRX-1011,2026-02-21,ERP Cloud Licencia Anual,Software,GBA Norte,5,1200.0,350.0,2026-02,6000.0,1750.0,4250.0,70.83
+TRX-1012,2026-06-11,Integración API / E-Commerce,Software,Córdoba,4,1100.0,390.0,2026-06,4400.0,1560.0,2840.0,64.55
+TRX-1013,2026-06-20,ERP Cloud Licencia Anual,Software,Rosario,5,1200.0,350.0,2026-06,6000.0,1750.0,4250.0,70.83
+TRX-1014,2026-03-11,Mantenimiento & Soporte Mensual,Servicios,Sin Especificar,5,300.0,90.0,2026-03,1500.0,450.0,1050.0,70.0
+TRX-1015,2026-04-09,ERP Cloud Licencia Anual,Software,CABA,1,1200.0,350.0,2026-04,1200.0,350.0,850.0,70.83
+TRX-1016,2026-08-05,ERP Cloud Licencia Anual,Software,CABA,5,1200.0,350.0,2026-08,6000.0,1750.0,4250.0,70.83
+TRX-1017,2026-11-05,Auditoría de Seguridad & Datos,Consultoría,GBA Oeste,2,950.0,310.0,2026-11,1900.0,620.0,1280.0,67.37
+TRX-1018,2026-07-19,Desarrollo Web Corporativo,Servicios,GBA Norte,5,850.0,280.0,2026-07,4250.0,1400.0,2850.0,67.06
+TRX-1019,2026-11-11,Desarrollo Web Corporativo,Servicios,Córdoba,2,850.0,280.0,2026-11,1700.0,560.0,1140.0,67.06
+TRX-1020,2026-02-17,Auditoría de Seguridad & Datos,Consultoría,CABA,2,950.0,310.0,2026-02,1900.0,620.0,1280.0,67.37
+TRX-1021,2026-10-26,Auditoría de Seguridad & Datos,Consultoría,CABA,1,950.0,310.0,2026-10,950.0,310.0,640.0,67.37
+TRX-1022,2026-10-28,Desarrollo Web Corporativo,Servicios,Sin Especificar,2,850.0,280.0,2026-10,1700.0,560.0,1140.0,67.06
+TRX-1023,2026-02-10,Mantenimiento & Soporte Mensual,Servicios,GBA Norte,3,300.0,90.0,2026-02,900.0,270.0,630.0,70.0
+TRX-1024,2026-03-13,Integración API / E-Commerce,Software,Córdoba,5,1100.0,390.0,2026-03,5500.0,1950.0,3550.0,64.55
+TRX-1026,2026-04-28,Mantenimiento & Soporte Mensual,Servicios,Rosario,2,300.0,90.0,2026-04,600.0,180.0,420.0,70.0
+TRX-1027,2026-03-14,Desarrollo Web Corporativo,Servicios,CABA,1,850.0,280.0,2026-03,850.0,280.0,570.0,67.06
+TRX-1028,2026-01-25,Mantenimiento & Soporte Mensual,Servicios,GBA Norte,4,300.0,90.0,2026-01,1200.0,360.0,840.0,70.0
+TRX-1029,2026-01-31,ERP Cloud Licencia Anual,Software,Córdoba,3,1200.0,350.0,2026-01,3600.0,1050.0,2550.0,70.83
+TRX-1030,2026-05-21,Auditoría de Seguridad & Datos,Consultoría,GBA Oeste,5,950.0,310.0,2026-05,4750.0,1550.0,3200.0,67.37
+TRX-1031,2026-03-24,Integración API / E-Commerce,Software,Rosario,2,1100.0,390.0,2026-03,2200.0,780.0,1420.0,64.55
+TRX-1032,2026-04-10,Auditoría de Seguridad & Datos,Consultoría,Córdoba,5,950.0,310.0,2026-04,4750.0,1550.0,3200.0,67.37
+TRX-1033,2026-08-28,Auditoría de Seguridad & Datos,Consultoría,GBA Norte,2,950.0,310.0,2026-08,1900.0,620.0,1280.0,67.37
+TRX-1034,2026-02-12,Desarrollo Web Corporativo,Servicios,Córdoba,2,850.0,280.0,2026-02,1700.0,560.0,1140.0,67.06
+TRX-1035,2026-05-26,Integración API / E-Commerce,Software,GBA Oeste,2,1100.0,390.0,2026-05,2200.0,780.0,1420.0,64.55
+TRX-1036,2026-10-13,Auditoría de Seguridad & Datos,Consultoría,Córdoba,5,950.0,310.0,2026-10,4750.0,1550.0,3200.0,67.37
+TRX-1037,2026-09-21,Integración API / E-Commerce,Software,Córdoba,5,1100.0,390.0,2026-09,5500.0,1950.0,3550.0,64.55
+TRX-1038,2026-07-18,ERP Cloud Licencia Anual,Software,GBA Norte,1,1200.0,350.0,2026-07,1200.0,350.0,850.0,70.83
+TRX-1039,2026-06-08,Mantenimiento & Soporte Mensual,Servicios,CABA,3,300.0,90.0,2026-06,900.0,270.0,630.0,70.0
+TRX-1040,2026-02-05,Mantenimiento & Soporte Mensual,Servicios,GBA Norte,1,300.0,90.0,2026-02,300.0,90.0,210.0,70.0
+TRX-1041,2026-03-29,Mantenimiento & Soporte Mensual,Servicios,CABA,3,300.0,90.0,2026-03,900.0,270.0,630.0,70.0
+TRX-1042,2026-06-09,Integración API / E-Commerce,Software,GBA Norte,2,1100.0,390.0,2026-06,2200.0,780.0,1420.0,64.55
+TRX-1043,2026-09-10,ERP Cloud Licencia Anual,Software,Rosario,3,1200.0,350.0,2026-09,3600.0,1050.0,2550.0,70.83
+TRX-1044,2026-01-27,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,5,300.0,90.0,2026-01,1500.0,450.0,1050.0,70.0
+TRX-1045,2026-03-06,Auditoría de Seguridad & Datos,Consultoría,Rosario,4,950.0,310.0,2026-03,3800.0,1240.0,2560.0,67.37
+TRX-1046,2026-11-17,Mantenimiento & Soporte Mensual,Servicios,GBA Norte,4,300.0,90.0,2026-11,1200.0,360.0,840.0,70.0
+TRX-1047,2026-08-04,ERP Cloud Licencia Anual,Software,CABA,1,1200.0,350.0,2026-08,1200.0,350.0,850.0,70.83
+TRX-1048,2026-02-11,Integración API / E-Commerce,Software,Sin Especificar,5,1100.0,390.0,2026-02,5500.0,1950.0,3550.0,64.55
+TRX-1049,2026-09-01,ERP Cloud Licencia Anual,Software,GBA Norte,1,1200.0,350.0,2026-09,1200.0,350.0,850.0,70.83
+TRX-1051,2026-01-23,Mantenimiento & Soporte Mensual,Servicios,CABA,3,300.0,90.0,2026-01,900.0,270.0,630.0,70.0
+TRX-1052,2026-03-11,ERP Cloud Licencia Anual,Software,Córdoba,4,1200.0,350.0,2026-03,4800.0,1400.0,3400.0,70.83
+TRX-1053,2026-07-16,Integración API / E-Commerce,Software,Sin Especificar,5,1100.0,390.0,2026-07,5500.0,1950.0,3550.0,64.55
+TRX-1054,2026-08-22,Desarrollo Web Corporativo,Servicios,GBA Norte,3,850.0,280.0,2026-08,2550.0,840.0,1710.0,67.06
+TRX-1055,2026-11-08,Auditoría de Seguridad & Datos,Consultoría,Sin Especificar,4,950.0,310.0,2026-11,3800.0,1240.0,2560.0,67.37
+TRX-1056,2026-10-24,Auditoría de Seguridad & Datos,Consultoría,Córdoba,1,950.0,310.0,2026-10,950.0,310.0,640.0,67.37
+TRX-1057,2026-08-31,Auditoría de Seguridad & Datos,Consultoría,GBA Norte,2,950.0,310.0,2026-08,1900.0,620.0,1280.0,67.37
+TRX-1058,2026-07-10,ERP Cloud Licencia Anual,Software,GBA Oeste,5,1200.0,350.0,2026-07,6000.0,1750.0,4250.0,70.83
+TRX-1059,2026-10-24,Auditoría de Seguridad & Datos,Consultoría,GBA Norte,2,950.0,310.0,2026-10,1900.0,620.0,1280.0,67.37
+TRX-1060,2026-02-24,Auditoría de Seguridad & Datos,Consultoría,GBA Norte,4,950.0,310.0,2026-02,3800.0,1240.0,2560.0,67.37
+TRX-1061,2026-11-01,Mantenimiento & Soporte Mensual,Servicios,Rosario,3,300.0,90.0,2026-11,900.0,270.0,630.0,70.0
+TRX-1062,2026-09-09,Desarrollo Web Corporativo,Servicios,Córdoba,3,850.0,280.0,2026-09,2550.0,840.0,1710.0,67.06
+TRX-1063,2026-02-04,Integración API / E-Commerce,Software,Córdoba,1,1100.0,390.0,2026-02,1100.0,390.0,710.0,64.55
+TRX-1064,2026-10-29,Desarrollo Web Corporativo,Servicios,Sin Especificar,5,850.0,280.0,2026-10,4250.0,1400.0,2850.0,67.06
+TRX-1065,2026-05-22,ERP Cloud Licencia Anual,Software,Córdoba,3,1200.0,350.0,2026-05,3600.0,1050.0,2550.0,70.83
+TRX-1066,2026-03-16,Desarrollo Web Corporativo,Servicios,GBA Oeste,2,850.0,280.0,2026-03,1700.0,560.0,1140.0,67.06
+TRX-1067,2026-05-28,Desarrollo Web Corporativo,Servicios,GBA Oeste,4,850.0,280.0,2026-05,3400.0,1120.0,2280.0,67.06
+TRX-1068,2026-09-17,Auditoría de Seguridad & Datos,Consultoría,Sin Especificar,3,950.0,310.0,2026-09,2850.0,930.0,1920.0,67.37
+TRX-1069,2026-06-29,ERP Cloud Licencia Anual,Software,CABA,3,1200.0,350.0,2026-06,3600.0,1050.0,2550.0,70.83
+TRX-1070,2026-07-02,Auditoría de Seguridad & Datos,Consultoría,GBA Norte,4,950.0,310.0,2026-07,3800.0,1240.0,2560.0,67.37
+TRX-1071,2026-06-10,ERP Cloud Licencia Anual,Software,Sin Especificar,3,1200.0,350.0,2026-06,3600.0,1050.0,2550.0,70.83
+TRX-1072,2026-03-09,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,4,300.0,90.0,2026-03,1200.0,360.0,840.0,70.0
+TRX-1073,2026-03-19,Mantenimiento & Soporte Mensual,Servicios,CABA,4,300.0,90.0,2026-03,1200.0,360.0,840.0,70.0
+TRX-1074,2026-05-14,Integración API / E-Commerce,Software,CABA,3,1100.0,390.0,2026-05,3300.0,1170.0,2130.0,64.55
+TRX-1076,2026-03-08,Mantenimiento & Soporte Mensual,Servicios,GBA Norte,1,300.0,90.0,2026-03,300.0,90.0,210.0,70.0
+TRX-1077,2026-03-01,Auditoría de Seguridad & Datos,Consultoría,Sin Especificar,4,950.0,310.0,2026-03,3800.0,1240.0,2560.0,67.37
+TRX-1078,2026-01-26,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,1,300.0,90.0,2026-01,300.0,90.0,210.0,70.0
+TRX-1079,2026-06-29,Integración API / E-Commerce,Software,Rosario,2,1100.0,390.0,2026-06,2200.0,780.0,1420.0,64.55
+TRX-1080,2026-09-13,Integración API / E-Commerce,Software,Córdoba,3,1100.0,390.0,2026-09,3300.0,1170.0,2130.0,64.55
+TRX-1081,2026-10-24,ERP Cloud Licencia Anual,Software,Rosario,2,1200.0,350.0,2026-10,2400.0,700.0,1700.0,70.83
+TRX-1082,2026-11-10,Auditoría de Seguridad & Datos,Consultoría,Sin Especificar,3,950.0,310.0,2026-11,2850.0,930.0,1920.0,67.37
+TRX-1083,2026-04-27,Mantenimiento & Soporte Mensual,Servicios,Córdoba,2,300.0,90.0,2026-04,600.0,180.0,420.0,70.0
+TRX-1084,2026-11-05,ERP Cloud Licencia Anual,Software,GBA Norte,1,1200.0,350.0,2026-11,1200.0,350.0,850.0,70.83
+TRX-1085,2026-06-25,Desarrollo Web Corporativo,Servicios,GBA Norte,5,850.0,280.0,2026-06,4250.0,1400.0,2850.0,67.06
+TRX-1086,2026-11-06,ERP Cloud Licencia Anual,Software,Córdoba,4,1200.0,350.0,2026-11,4800.0,1400.0,3400.0,70.83
+TRX-1087,2026-10-18,Mantenimiento & Soporte Mensual,Servicios,GBA Norte,4,300.0,90.0,2026-10,1200.0,360.0,840.0,70.0
+TRX-1088,2026-03-30,Auditoría de Seguridad & Datos,Consultoría,Sin Especificar,2,950.0,310.0,2026-03,1900.0,620.0,1280.0,67.37
+TRX-1089,2026-02-07,Integración API / E-Commerce,Software,Córdoba,2,1100.0,390.0,2026-02,2200.0,780.0,1420.0,64.55
+TRX-1090,2026-05-20,Integración API / E-Commerce,Software,CABA,2,1100.0,390.0,2026-05,2200.0,780.0,1420.0,64.55
+TRX-1091,2026-08-22,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,1,300.0,90.0,2026-08,300.0,90.0,210.0,70.0
+TRX-1092,2026-08-02,Desarrollo Web Corporativo,Servicios,CABA,5,850.0,280.0,2026-08,4250.0,1400.0,2850.0,67.06
+TRX-1093,2026-11-17,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,4,300.0,90.0,2026-11,1200.0,360.0,840.0,70.0
+TRX-1094,2026-07-03,Desarrollo Web Corporativo,Servicios,CABA,1,850.0,280.0,2026-07,850.0,280.0,570.0,67.06
+TRX-1095,2026-04-23,Integración API / E-Commerce,Software,Rosario,1,1100.0,390.0,2026-04,1100.0,390.0,710.0,64.55
+TRX-1096,2026-06-08,Desarrollo Web Corporativo,Servicios,Rosario,4,850.0,280.0,2026-06,3400.0,1120.0,2280.0,67.06
+TRX-1097,2026-01-23,Integración API / E-Commerce,Software,Rosario,5,1100.0,390.0,2026-01,5500.0,1950.0,3550.0,64.55
+TRX-1098,2026-10-01,Mantenimiento & Soporte Mensual,Servicios,Rosario,1,300.0,90.0,2026-10,300.0,90.0,210.0,70.0
+TRX-1099,2026-02-25,Mantenimiento & Soporte Mensual,Servicios,Córdoba,5,300.0,90.0,2026-02,1500.0,450.0,1050.0,70.0
+TRX-1101,2026-07-27,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,5,300.0,90.0,2026-07,1500.0,450.0,1050.0,70.0
+TRX-1102,2026-03-31,Auditoría de Seguridad & Datos,Consultoría,GBA Oeste,1,950.0,310.0,2026-03,950.0,310.0,640.0,67.37
+TRX-1103,2026-08-13,Integración API / E-Commerce,Software,CABA,2,1100.0,390.0,2026-08,2200.0,780.0,1420.0,64.55
+TRX-1104,2026-06-07,ERP Cloud Licencia Anual,Software,CABA,1,1200.0,350.0,2026-06,1200.0,350.0,850.0,70.83
+TRX-1105,2026-07-13,Mantenimiento & Soporte Mensual,Servicios,CABA,4,300.0,90.0,2026-07,1200.0,360.0,840.0,70.0
+TRX-1106,2026-01-06,Integración API / E-Commerce,Software,CABA,1,1100.0,390.0,2026-01,1100.0,390.0,710.0,64.55
+TRX-1107,2026-06-10,ERP Cloud Licencia Anual,Software,Sin Especificar,1,1200.0,350.0,2026-06,1200.0,350.0,850.0,70.83
+TRX-1108,2026-01-24,Desarrollo Web Corporativo,Servicios,GBA Norte,2,850.0,280.0,2026-01,1700.0,560.0,1140.0,67.06
+TRX-1109,2026-07-11,Integración API / E-Commerce,Software,Rosario,1,1100.0,390.0,2026-07,1100.0,390.0,710.0,64.55
+TRX-1110,2026-11-04,Mantenimiento & Soporte Mensual,Servicios,Sin Especificar,4,300.0,90.0,2026-11,1200.0,360.0,840.0,70.0
+TRX-1111,2026-06-21,Integración API / E-Commerce,Software,Córdoba,2,1100.0,390.0,2026-06,2200.0,780.0,1420.0,64.55
+TRX-1112,2026-01-24,ERP Cloud Licencia Anual,Software,Córdoba,1,1200.0,350.0,2026-01,1200.0,350.0,850.0,70.83
+TRX-1113,2026-09-24,ERP Cloud Licencia Anual,Software,GBA Oeste,1,1200.0,350.0,2026-09,1200.0,350.0,850.0,70.83
+TRX-1114,2026-10-31,Integración API / E-Commerce,Software,CABA,5,1100.0,390.0,2026-10,5500.0,1950.0,3550.0,64.55
+TRX-1115,2026-06-11,Mantenimiento & Soporte Mensual,Servicios,CABA,3,300.0,90.0,2026-06,900.0,270.0,630.0,70.0
+TRX-1116,2026-04-26,Mantenimiento & Soporte Mensual,Servicios,CABA,4,300.0,90.0,2026-04,1200.0,360.0,840.0,70.0
+TRX-1117,2026-08-01,Auditoría de Seguridad & Datos,Consultoría,GBA Norte,4,950.0,310.0,2026-08,3800.0,1240.0,2560.0,67.37
+TRX-1118,2026-09-09,ERP Cloud Licencia Anual,Software,GBA Oeste,5,1200.0,350.0,2026-09,6000.0,1750.0,4250.0,70.83
+TRX-1119,2026-10-04,Auditoría de Seguridad & Datos,Consultoría,Córdoba,2,950.0,310.0,2026-10,1900.0,620.0,1280.0,67.37
+TRX-1120,2026-10-09,Integración API / E-Commerce,Software,CABA,2,1100.0,390.0,2026-10,2200.0,780.0,1420.0,64.55
+TRX-1121,2026-01-23,ERP Cloud Licencia Anual,Software,CABA,1,1200.0,350.0,2026-01,1200.0,350.0,850.0,70.83
+TRX-1122,2026-10-17,ERP Cloud Licencia Anual,Software,Sin Especificar,4,1200.0,350.0,2026-10,4800.0,1400.0,3400.0,70.83
+TRX-1123,2026-01-28,Desarrollo Web Corporativo,Servicios,GBA Oeste,2,850.0,280.0,2026-01,1700.0,560.0,1140.0,67.06
+TRX-1124,2026-09-02,Integración API / E-Commerce,Software,CABA,3,1100.0,390.0,2026-09,3300.0,1170.0,2130.0,64.55
+TRX-1126,2026-02-19,ERP Cloud Licencia Anual,Software,GBA Norte,2,1200.0,350.0,2026-02,2400.0,700.0,1700.0,70.83
+TRX-1127,2026-02-12,Mantenimiento & Soporte Mensual,Servicios,Rosario,2,300.0,90.0,2026-02,600.0,180.0,420.0,70.0
+TRX-1128,2026-10-13,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,1,300.0,90.0,2026-10,300.0,90.0,210.0,70.0
+TRX-1129,2026-09-23,ERP Cloud Licencia Anual,Software,Sin Especificar,5,1200.0,350.0,2026-09,6000.0,1750.0,4250.0,70.83
+TRX-1130,2026-09-02,Mantenimiento & Soporte Mensual,Servicios,GBA Norte,2,300.0,90.0,2026-09,600.0,180.0,420.0,70.0
+TRX-1131,2026-09-17,Desarrollo Web Corporativo,Servicios,CABA,3,850.0,280.0,2026-09,2550.0,840.0,1710.0,67.06
+TRX-1132,2026-10-11,Integración API / E-Commerce,Software,Rosario,1,1100.0,390.0,2026-10,1100.0,390.0,710.0,64.55
+TRX-1133,2026-07-20,Integración API / E-Commerce,Software,CABA,2,1100.0,390.0,2026-07,2200.0,780.0,1420.0,64.55
+TRX-1134,2026-03-19,Integración API / E-Commerce,Software,CABA,5,1100.0,390.0,2026-03,5500.0,1950.0,3550.0,64.55
+TRX-1135,2026-03-15,Mantenimiento & Soporte Mensual,Servicios,Rosario,5,300.0,90.0,2026-03,1500.0,450.0,1050.0,70.0
+TRX-1136,2026-05-02,Integración API / E-Commerce,Software,CABA,1,1100.0,390.0,2026-05,1100.0,390.0,710.0,64.55
+TRX-1137,2026-08-18,Mantenimiento & Soporte Mensual,Servicios,GBA Norte,3,300.0,90.0,2026-08,900.0,270.0,630.0,70.0
+TRX-1138,2026-04-17,Mantenimiento & Soporte Mensual,Servicios,Córdoba,4,300.0,90.0,2026-04,1200.0,360.0,840.0,70.0
+TRX-1139,2026-09-11,Integración API / E-Commerce,Software,CABA,4,1100.0,390.0,2026-09,4400.0,1560.0,2840.0,64.55
+TRX-1140,2026-01-26,ERP Cloud Licencia Anual,Software,Córdoba,5,1200.0,350.0,2026-01,6000.0,1750.0,4250.0,70.83
+TRX-1141,2026-05-25,Auditoría de Seguridad & Datos,Consultoría,Rosario,2,950.0,310.0,2026-05,1900.0,620.0,1280.0,67.37
+TRX-1142,2026-09-09,Integración API / E-Commerce,Software,GBA Norte,3,1100.0,390.0,2026-09,3300.0,1170.0,2130.0,64.55
+TRX-1143,2026-07-22,ERP Cloud Licencia Anual,Software,Rosario,2,1200.0,350.0,2026-07,2400.0,700.0,1700.0,70.83
+TRX-1144,2026-10-14,Mantenimiento & Soporte Mensual,Servicios,Sin Especificar,5,300.0,90.0,2026-10,1500.0,450.0,1050.0,70.0
+TRX-1145,2026-04-16,Auditoría de Seguridad & Datos,Consultoría,Córdoba,5,950.0,310.0,2026-04,4750.0,1550.0,3200.0,67.37
+TRX-1146,2026-06-14,ERP Cloud Licencia Anual,Software,GBA Norte,3,1200.0,350.0,2026-06,3600.0,1050.0,2550.0,70.83
+TRX-1147,2026-10-04,ERP Cloud Licencia Anual,Software,Córdoba,4,1200.0,350.0,2026-10,4800.0,1400.0,3400.0,70.83
+TRX-1148,2026-02-10,Desarrollo Web Corporativo,Servicios,Córdoba,1,850.0,280.0,2026-02,850.0,280.0,570.0,67.06
+TRX-1149,2026-03-07,ERP Cloud Licencia Anual,Software,GBA Oeste,1,1200.0,350.0,2026-03,1200.0,350.0,850.0,70.83
+TRX-1151,2026-01-30,Auditoría de Seguridad & Datos,Consultoría,Córdoba,4,950.0,310.0,2026-01,3800.0,1240.0,2560.0,67.37
+TRX-1152,2026-02-26,Mantenimiento & Soporte Mensual,Servicios,Córdoba,1,300.0,90.0,2026-02,300.0,90.0,210.0,70.0
+TRX-1153,2026-09-19,ERP Cloud Licencia Anual,Software,Córdoba,5,1200.0,350.0,2026-09,6000.0,1750.0,4250.0,70.83
+TRX-1154,2026-07-03,Desarrollo Web Corporativo,Servicios,Sin Especificar,1,850.0,280.0,2026-07,850.0,280.0,570.0,67.06
+TRX-1155,2026-04-05,Mantenimiento & Soporte Mensual,Servicios,CABA,4,300.0,90.0,2026-04,1200.0,360.0,840.0,70.0
+TRX-1156,2026-03-24,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,1,300.0,90.0,2026-03,300.0,90.0,210.0,70.0
+TRX-1157,2026-07-10,Mantenimiento & Soporte Mensual,Servicios,Rosario,5,300.0,90.0,2026-07,1500.0,450.0,1050.0,70.0
+TRX-1158,2026-04-26,ERP Cloud Licencia Anual,Software,Sin Especificar,5,1200.0,350.0,2026-04,6000.0,1750.0,4250.0,70.83
+TRX-1159,2026-06-27,Desarrollo Web Corporativo,Servicios,Sin Especificar,1,850.0,280.0,2026-06,850.0,280.0,570.0,67.06
+TRX-1160,2026-05-19,Integración API / E-Commerce,Software,Sin Especificar,3,1100.0,390.0,2026-05,3300.0,1170.0,2130.0,64.55
+TRX-1161,2026-02-12,Mantenimiento & Soporte Mensual,Servicios,CABA,1,300.0,90.0,2026-02,300.0,90.0,210.0,70.0
+TRX-1162,2026-11-16,Mantenimiento & Soporte Mensual,Servicios,CABA,1,300.0,90.0,2026-11,300.0,90.0,210.0,70.0
+TRX-1163,2026-06-11,ERP Cloud Licencia Anual,Software,GBA Norte,1,1200.0,350.0,2026-06,1200.0,350.0,850.0,70.83
+TRX-1164,2026-07-15,Mantenimiento & Soporte Mensual,Servicios,Córdoba,3,300.0,90.0,2026-07,900.0,270.0,630.0,70.0
+TRX-1165,2026-09-23,Auditoría de Seguridad & Datos,Consultoría,GBA Oeste,5,950.0,310.0,2026-09,4750.0,1550.0,3200.0,67.37
+TRX-1166,2026-06-21,Desarrollo Web Corporativo,Servicios,Rosario,5,850.0,280.0,2026-06,4250.0,1400.0,2850.0,67.06
+TRX-1167,2026-03-02,Auditoría de Seguridad & Datos,Consultoría,GBA Oeste,1,950.0,310.0,2026-03,950.0,310.0,640.0,67.37
+TRX-1168,2026-07-25,Desarrollo Web Corporativo,Servicios,Sin Especificar,5,850.0,280.0,2026-07,4250.0,1400.0,2850.0,67.06
+TRX-1169,2026-10-08,Auditoría de Seguridad & Datos,Consultoría,Sin Especificar,1,950.0,310.0,2026-10,950.0,310.0,640.0,67.37
+TRX-1170,2026-06-05,Auditoría de Seguridad & Datos,Consultoría,GBA Oeste,4,950.0,310.0,2026-06,3800.0,1240.0,2560.0,67.37
+TRX-1171,2026-03-19,Desarrollo Web Corporativo,Servicios,GBA Oeste,2,850.0,280.0,2026-03,1700.0,560.0,1140.0,67.06
+TRX-1172,2026-04-04,Desarrollo Web Corporativo,Servicios,Sin Especificar,5,850.0,280.0,2026-04,4250.0,1400.0,2850.0,67.06
+TRX-1173,2026-08-20,Auditoría de Seguridad & Datos,Consultoría,Rosario,5,950.0,310.0,2026-08,4750.0,1550.0,3200.0,67.37
+TRX-1174,2026-09-11,ERP Cloud Licencia Anual,Software,Córdoba,4,1200.0,350.0,2026-09,4800.0,1400.0,3400.0,70.83
+TRX-1176,2026-08-20,Desarrollo Web Corporativo,Servicios,Sin Especificar,3,850.0,280.0,2026-08,2550.0,840.0,1710.0,67.06
+TRX-1177,2026-07-10,Mantenimiento & Soporte Mensual,Servicios,Sin Especificar,4,300.0,90.0,2026-07,1200.0,360.0,840.0,70.0
+TRX-1178,2026-01-04,ERP Cloud Licencia Anual,Software,Sin Especificar,2,1200.0,350.0,2026-01,2400.0,700.0,1700.0,70.83
+TRX-1179,2026-10-08,Integración API / E-Commerce,Software,CABA,2,1100.0,390.0,2026-10,2200.0,780.0,1420.0,64.55
+TRX-1180,2026-07-29,Desarrollo Web Corporativo,Servicios,Sin Especificar,4,850.0,280.0,2026-07,3400.0,1120.0,2280.0,67.06
+TRX-1181,2026-08-09,Integración API / E-Commerce,Software,GBA Oeste,4,1100.0,390.0,2026-08,4400.0,1560.0,2840.0,64.55
+TRX-1182,2026-10-04,Integración API / E-Commerce,Software,GBA Norte,3,1100.0,390.0,2026-10,3300.0,1170.0,2130.0,64.55
+TRX-1183,2026-03-28,Mantenimiento & Soporte Mensual,Servicios,Rosario,4,300.0,90.0,2026-03,1200.0,360.0,840.0,70.0
+TRX-1184,2026-01-04,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,4,300.0,90.0,2026-01,1200.0,360.0,840.0,70.0
+TRX-1185,2026-07-10,Desarrollo Web Corporativo,Servicios,CABA,4,850.0,280.0,2026-07,3400.0,1120.0,2280.0,67.06
+TRX-1186,2026-09-05,ERP Cloud Licencia Anual,Software,Sin Especificar,3,1200.0,350.0,2026-09,3600.0,1050.0,2550.0,70.83
+TRX-1187,2026-06-24,Desarrollo Web Corporativo,Servicios,GBA Oeste,4,850.0,280.0,2026-06,3400.0,1120.0,2280.0,67.06
+TRX-1188,2026-04-27,Desarrollo Web Corporativo,Servicios,Córdoba,1,850.0,280.0,2026-04,850.0,280.0,570.0,67.06
+TRX-1189,2026-05-01,Auditoría de Seguridad & Datos,Consultoría,CABA,1,950.0,310.0,2026-05,950.0,310.0,640.0,67.37
+TRX-1190,2026-01-31,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,5,300.0,90.0,2026-01,1500.0,450.0,1050.0,70.0
+TRX-1191,2026-05-04,Mantenimiento & Soporte Mensual,Servicios,Córdoba,4,300.0,90.0,2026-05,1200.0,360.0,840.0,70.0
+TRX-1192,2026-07-07,ERP Cloud Licencia Anual,Software,GBA Norte,4,1200.0,350.0,2026-07,4800.0,1400.0,3400.0,70.83
+TRX-1193,2026-02-14,Mantenimiento & Soporte Mensual,Servicios,Rosario,3,300.0,90.0,2026-02,900.0,270.0,630.0,70.0
+TRX-1194,2026-05-02,ERP Cloud Licencia Anual,Software,Sin Especificar,5,1200.0,350.0,2026-05,6000.0,1750.0,4250.0,70.83
+TRX-1195,2026-07-16,Desarrollo Web Corporativo,Servicios,GBA Oeste,5,850.0,280.0,2026-07,4250.0,1400.0,2850.0,67.06
+TRX-1196,2026-04-02,Desarrollo Web Corporativo,Servicios,Rosario,3,850.0,280.0,2026-04,2550.0,840.0,1710.0,67.06
+TRX-1197,2026-07-29,Auditoría de Seguridad & Datos,Consultoría,Córdoba,4,950.0,310.0,2026-07,3800.0,1240.0,2560.0,67.37
+TRX-1198,2026-11-05,Mantenimiento & Soporte Mensual,Servicios,Córdoba,3,300.0,90.0,2026-11,900.0,270.0,630.0,70.0
+TRX-1199,2026-09-04,Desarrollo Web Corporativo,Servicios,GBA Norte,3,850.0,280.0,2026-09,2550.0,840.0,1710.0,67.06
+TRX-1201,2026-02-28,Auditoría de Seguridad & Datos,Consultoría,GBA Norte,5,950.0,310.0,2026-02,4750.0,1550.0,3200.0,67.37
+TRX-1202,2026-10-21,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,4,300.0,90.0,2026-10,1200.0,360.0,840.0,70.0
+TRX-1203,2026-01-29,ERP Cloud Licencia Anual,Software,CABA,3,1200.0,350.0,2026-01,3600.0,1050.0,2550.0,70.83
+TRX-1204,2026-09-07,Desarrollo Web Corporativo,Servicios,Sin Especificar,4,850.0,280.0,2026-09,3400.0,1120.0,2280.0,67.06
+TRX-1205,2026-03-10,Auditoría de Seguridad & Datos,Consultoría,Rosario,4,950.0,310.0,2026-03,3800.0,1240.0,2560.0,67.37
+TRX-1206,2026-01-28,Auditoría de Seguridad & Datos,Consultoría,CABA,5,950.0,310.0,2026-01,4750.0,1550.0,3200.0,67.37
+TRX-1207,2026-03-19,Integración API / E-Commerce,Software,Sin Especificar,3,1100.0,390.0,2026-03,3300.0,1170.0,2130.0,64.55
+TRX-1208,2026-10-03,Integración API / E-Commerce,Software,GBA Norte,2,1100.0,390.0,2026-10,2200.0,780.0,1420.0,64.55
+TRX-1209,2026-06-12,Desarrollo Web Corporativo,Servicios,Sin Especificar,3,850.0,280.0,2026-06,2550.0,840.0,1710.0,67.06
+TRX-1210,2026-09-25,ERP Cloud Licencia Anual,Software,GBA Norte,5,1200.0,350.0,2026-09,6000.0,1750.0,4250.0,70.83
+TRX-1211,2026-04-13,Auditoría de Seguridad & Datos,Consultoría,CABA,4,950.0,310.0,2026-04,3800.0,1240.0,2560.0,67.37
+TRX-1212,2026-09-02,Desarrollo Web Corporativo,Servicios,Rosario,4,850.0,280.0,2026-09,3400.0,1120.0,2280.0,67.06
+TRX-1213,2026-11-02,Auditoría de Seguridad & Datos,Consultoría,GBA Norte,2,950.0,310.0,2026-11,1900.0,620.0,1280.0,67.37
+TRX-1214,2026-02-12,Integración API / E-Commerce,Software,Córdoba,2,1100.0,390.0,2026-02,2200.0,780.0,1420.0,64.55
+TRX-1215,2026-07-10,ERP Cloud Licencia Anual,Software,Sin Especificar,3,1200.0,350.0,2026-07,3600.0,1050.0,2550.0,70.83
+TRX-1216,2026-07-31,Auditoría de Seguridad & Datos,Consultoría,Sin Especificar,2,950.0,310.0,2026-07,1900.0,620.0,1280.0,67.37
+TRX-1217,2026-10-28,Mantenimiento & Soporte Mensual,Servicios,GBA Oeste,2,300.0,90.0,2026-10,600.0,180.0,420.0,70.0
+TRX-1218,2026-04-25,Integración API / E-Commerce,Software,Córdoba,1,1100.0,390.0,2026-04,1100.0,390.0,710.0,64.55
+TRX-1219,2026-06-07,Auditoría de Seguridad & Datos,Consultoría,Córdoba,2,950.0,310.0,2026-06,1900.0,620.0,1280.0,67.37
+TRX-1220,2026-08-18,Desarrollo Web Corporativo,Servicios,Rosario,1,850.0,280.0,2026-08,850.0,280.0,570.0,67.06
+TRX-1221,2026-01-13,Mantenimiento & Soporte Mensual,Servicios,CABA,3,300.0,90.0,2026-01,900.0,270.0,630.0,70.0
+TRX-1222,2026-11-13,Mantenimiento & Soporte Mensual,Servicios,Sin Especificar,2,300.0,90.0,2026-11,600.0,180.0,420.0,70.0
+TRX-1223,2026-04-29,Desarrollo Web Corporativo,Servicios,Sin Especificar,5,850.0,280.0,2026-04,4250.0,1400.0,2850.0,67.06
+TRX-1224,2026-03-13,Mantenimiento & Soporte Mensual,Servicios,Sin Especificar,4,300.0,90.0,2026-03,1200.0,360.0,840.0,70.0
+TRX-1226,2026-07-04,Mantenimiento & Soporte Mensual,Servicios,Rosario,3,300.0,90.0,2026-07,900.0,270.0,630.0,70.0
+TRX-1227,2026-04-17,Desarrollo Web Corporativo,Servicios,CABA,4,850.0,280.0,2026-04,3400.0,1120.0,2280.0,67.06
+TRX-1228,2026-05-31,Desarrollo Web Corporativo,Servicios,CABA,4,850.0,280.0,2026-05,3400.0,1120.0,2280.0,67.06
+TRX-1229,2026-04-08,Desarrollo Web Corporativo,Servicios,CABA,3,850.0,280.0,2026-04,2550.0,840.0,1710.0,67.06
+TRX-1230,2026-05-18,Auditoría de Seguridad & Datos,Consultoría,Córdoba,3,950.0,310.0,2026-05,2850.0,930.0,1920.0,67.37
+TRX-1231,2026-06-07,Auditoría de Seguridad & Datos,Consultoría,Sin Especificar,1,950.0,310.0,2026-06,950.0,310.0,640.0,67.37
+TRX-1232,2026-05-30,Integración API / E-Commerce,Software,Sin Especificar,5,1100.0,390.0,2026-05,5500.0,1950.0,3550.0,64.55
+TRX-1233,2026-01-21,Auditoría de Seguridad & Datos,Consultoría,Córdoba,5,950.0,310.0,2026-01,4750.0,1550.0,3200.0,67.37
+TRX-1234,2026-01-12,Auditoría de Seguridad & Datos,Consultoría,CABA,1,950.0,310.0,2026-01,950.0,310.0,640.0,67.37
+TRX-1235,2026-10-29,Desarrollo Web Corporativo,Servicios,Sin Especificar,2,850.0,280.0,2026-10,1700.0,560.0,1140.0,67.06
+TRX-1236,2026-03-30,Mantenimiento & Soporte Mensual,Servicios,Rosario,1,300.0,90.0,2026-03,300.0,90.0,210.0,70.0
+TRX-1237,2026-03-24,Integración API / E-Commerce,Software,Sin Especificar,1,1100.0,390.0,2026-03,1100.0,390.0,710.0,64.55
+TRX-1238,2026-08-21,ERP Cloud Licencia Anual,Software,Rosario,4,1200.0,350.0,2026-08,4800.0,1400.0,3400.0,70.83
+TRX-1239,2026-06-11,Integración API / E-Commerce,Software,CABA,5,1100.0,390.0,2026-06,5500.0,1950.0,3550.0,64.55
+TRX-1240,2026-11-02,ERP Cloud Licencia Anual,Software,Sin Especificar,4,1200.0,350.0,2026-11,4800.0,1400.0,3400.0,70.83
+TRX-1241,2026-02-03,Integración API / E-Commerce,Software,GBA Norte,2,1100.0,390.0,2026-02,2200.0,780.0,1420.0,64.55
+TRX-1242,2026-05-04,Mantenimiento & Soporte Mensual,Servicios,CABA,3,300.0,90.0,2026-05,900.0,270.0,630.0,70.0
+TRX-1243,2026-10-18,ERP Cloud Licencia Anual,Software,Rosario,5,1200.0,350.0,2026-10,6000.0,1750.0,4250.0,70.83
+TRX-1244,2026-05-20,Desarrollo Web Corporativo,Servicios,Sin Especificar,4,850.0,280.0,2026-05,3400.0,1120.0,2280.0,67.06
+TRX-1245,2026-11-05,Desarrollo Web Corporativo,Servicios,Sin Especificar,4,850.0,280.0,2026-11,3400.0,1120.0,2280.0,67.06
+TRX-1246,2026-06-01,Auditoría de Seguridad & Datos,Consultoría,Córdoba,3,950.0,310.0,2026-06,2850.0,930.0,1920.0,67.37
+TRX-1247,2026-11-17,ERP Cloud Licencia Anual,Software,Rosario,5,1200.0,350.0,2026-11,6000.0,1750.0,4250.0,70.83
+TRX-1248,2026-02-28,Auditoría de Seguridad & Datos,Consultoría,CABA,1,950.0,310.0,2026-02,950.0,310.0,640.0,67.37
+TRX-1249,2026-01-21,ERP Cloud Licencia Anual,Software,GBA Norte,2,1200.0,350.0,2026-01,2400.0,700.0,1700.0,70.83
